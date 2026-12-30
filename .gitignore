@@ -1,0 +1,22 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# MLflow local tracking data
+mlflow.db
+mlruns/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
