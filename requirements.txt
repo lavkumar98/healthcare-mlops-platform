@@ -1,5 +1,6 @@
 fastapi
 uvicorn
-pandas
+pandas==2.3.3
 scikit-learn==1.10.0
 joblib
+evidently==0.7.23

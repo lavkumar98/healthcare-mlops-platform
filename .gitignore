@@ -20,3 +20,6 @@ mlruns/
 .vscode/
 .idea/
 .DS_Store
+# Monitoring generated files
+data/processed/production_data.csv
+reports/

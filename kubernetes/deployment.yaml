@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: healthcare-api
-          image: healthcare-mlops-api:v2
+          image: ghcr.io/lavkumar98/healthcare-mlops-platform:latest
           imagePullPolicy: IfNotPresent
 
           ports:
